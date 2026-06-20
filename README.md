@@ -126,7 +126,7 @@ NoviTech Private Limited
 
 ## 📫 Contact
 
-Email: mohemmedibrahim55@gmail.com
+Email: mohemmedibrahimm55@gmail.com
 
 GitHub: https://github.com/mohemmed-ibrahim
 
