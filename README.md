@@ -111,7 +111,6 @@ NoviTech Private Limited
 
 - Tamil
 - English
-- Arabic
 
 ---
 
